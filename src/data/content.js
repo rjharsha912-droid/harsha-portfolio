@@ -10,10 +10,9 @@ export const profile = {
     "Third-year AI & Data Science student at Karpagam College of Engineering, turning ideas in machine learning and web development into products people can actually use.",
   // Put your photo in /public (e.g. /public/profile.jpg) and set image: "/profile.jpg"
   image: "",
-  email: "your.email@example.com",
+  email: "rjharsha912@gmai.com",
   linkedin: "https://www.linkedin.com/in/harsha-r-j-678363331/",
-  github: "#",
-  instagram: "#",
+  github: "https://github.com/rjharsha912-droid",
   resume: "", // e.g. "/resume.pdf" (put the file in /public). Leave empty to hide the button.
 };
 
@@ -30,7 +29,7 @@ export const nav = [
 export const about = {
   paragraphs: [
     "I'm a third-year B.Tech student in Artificial Intelligence and Data Science who likes building things that work end to end: a model, the interface around it, and the problem it solves for a real person.",
-    "My journey started with C, Python and Java, and grew into machine learning, deep learning and web development. Data Structures & Algorithms keep my problem-solving sharp, and hackathons are where I test it under pressure.",
+    "My journey started with Python and Java, and grew into machine learning, deep learning and web development. Data Structures & Algorithms keep my problem-solving sharp, and hackathons are where I test it under pressure.",
     "As a Gemini Student Ambassador 2026, I help my campus explore AI hands-on. I'm now preparing for software engineering roles and looking for teams where I can keep building and learning.",
   ],
   interests: ["Artificial Intelligence", "Machine Learning", "Deep Learning", "Web Development", "Data Structures & Algorithms"],
@@ -38,7 +37,6 @@ export const about = {
 
 // icon = any lucide-react icon name used in components/iconMap
 export const skills = [
-  { name: "C", group: "Languages", icon: "Terminal" },
   { name: "Python", group: "Languages", icon: "Code2" },
   { name: "Java", group: "Languages", icon: "Coffee" },
   { name: "HTML", group: "Web", icon: "Globe" },
@@ -61,19 +59,21 @@ export const experience = [
   },
   {
     role: "Intern",
-    org: "Bright Pathway PTE",
-    period: "Aug 2026 – Present",
+    org: "Karpagam College of Engineering",
+    period: "May 2026 – July 2026",
     description:
       "Internship started August 2026. ✏️ Add your role, team and what you're working on here.",
   },
 ];
 
 export const achievements = [
+  { title: "36-Hours Hackathon", detail: "NIT Trichy", result: "Winner" },
   { title: "HackArena 2.0", detail: "IIIT Delhi", result: "Top 25" },
   { title: "Confluence", detail: "Hackathon", result: "Top 100" },
   { title: "Elevate", detail: "Hackathon", result: "Top 10" },
   { title: "Dev Fusion", detail: "IIT Bombay", result: "Cleared Round 4" },
   { title: "Gemini Student Ambassador", detail: "Google · 2026", result: "Selected" },
+  
 ];
 
 export const projects = [
