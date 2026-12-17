@@ -10,7 +10,7 @@ export const profile = {
     "Third-year AI & Data Science student at Karpagam College of Engineering, turning ideas in machine learning and web development into products people can actually use.",
   // Put your photo in /public (e.g. /public/profile.jpg) and set image: "/profile.jpg"
   image: "",
-  email: "rjharsha912@gmai.com",
+  email: "rjharsha912@gmail.com",
   linkedin: "https://www.linkedin.com/in/harsha-r-j-678363331/",
   github: "https://github.com/rjharsha912-droid",
   instagram: "#",
@@ -63,7 +63,7 @@ export const experience = [
     org: "Karpagam College of Engineering",
     period: "May 2026 – July 2026",
     description:
-      "Internship started August 2026. ✏️ Add your role, team and what you're working on here.",
+      "Worked on hands-on projects and built practical skills in AI and machine learning through project-based learning.",
   },
 ];
 
