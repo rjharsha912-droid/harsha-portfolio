@@ -13,6 +13,7 @@ export const profile = {
   email: "rjharsha912@gmai.com",
   linkedin: "https://www.linkedin.com/in/harsha-r-j-678363331/",
   github: "https://github.com/rjharsha912-droid",
+  instagram: "#",
   resume: "", // e.g. "/resume.pdf" (put the file in /public). Leave empty to hide the button.
 };
 
